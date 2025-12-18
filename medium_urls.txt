@@ -1,0 +1,5 @@
+https://medium.com/towards-data-science/python-for-beginners-a-complete-guide-2024
+https://towardsdatascience.com/machine-learning-basics-explained
+https://medium.com/@dataanalyst/data-visualization-best-practices
+https://medium.com/programming/10-python-tips-for-better-code
+https://towardsdatascience.com/neural-networks-explained-simply
