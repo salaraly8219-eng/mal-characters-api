@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAL Character Finder | Anime Character Similarity Search</title>
+    <meta name="description" content="Find similar anime characters from MyAnimeList using AI-powered similarity search">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-glow"></div>
+    
+    <main class="container">
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">⭐</span>
+                <h1>MAL Character Finder</h1>
+            </div>
+            <p class="tagline">Discover similar anime characters using AI</p>
+        </header>
+
+        <section class="search-section">
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Enter character name, trait, or keyword..."
+                    autocomplete="off"
+                >
+                <button id="searchBtn" class="search-btn">
+                    <span class="btn-text">Search</span>
+                    <span class="btn-icon">🔍</span>
+                </button>
+            </div>
+            <div class="search-hints">
+                <span>Try:</span>
+                <button class="hint-tag" data-query="hero">hero</button>
+                <button class="hint-tag" data-query="villain">villain</button>
+                <button class="hint-tag" data-query="magic">magic</button>
+                <button class="hint-tag" data-query="sword">sword</button>
+            </div>
+        </section>
+
+        <section id="results" class="results-section">
+            <div id="loader" class="loader hidden">
+                <div class="spinner"></div>
+                <p>Searching characters...</p>
+            </div>
+            <div id="error" class="error-message hidden"></div>
+            <div id="resultsGrid" class="results-grid"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Powered by MyAnimeList Data • Built with 💜</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
